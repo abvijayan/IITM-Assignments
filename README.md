@@ -1,2 +1,2 @@
-A folder to upload decision-tree,hieracrhial clustering and naive-bayes assignments and share
+A folder to upload SVM assignments and share
 
